@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Madhumitha
+# Hey there! 👋 I'm Madhumitha S
 
 ### 💻 CSE (AI & DS) Undergraduate | Aspiring Developer
 
@@ -69,10 +69,6 @@ I'm always open to learning, collaborating on projects, and connecting with peop
 
 ---
 
-### 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=madhumitha29s&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madhumitha29s&layout=compact&theme=tokyonight)
 
 ⭐ *Learning. Building. Exploring.*
